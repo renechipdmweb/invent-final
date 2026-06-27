@@ -1,0 +1,1131 @@
+﻿<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>INVENT CONFERENCE </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="img/a&#32;lo.png">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Normalize CSS -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="css/animate.min.css">
+    <!-- Font-awesome CSS-->
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <!-- Owl Caousel CSS -->
+    <link rel="stylesheet" href="vendor/OwlCarousel/owl.carousel.min.css">
+    <link rel="stylesheet" href="vendor/OwlCarousel/owl.theme.default.min.css">
+    <!-- Main Menu CSS -->
+    <link rel="stylesheet" href="css/meanmenu.min.css">
+    <!-- nivo slider CSS -->
+    <link rel="stylesheet" href="vendor/slider/css/nivo-slider.css" type="text/css" />
+    <link rel="stylesheet" href="vendor/slider/css/preview.css" type="text/css" media="screen" />
+    <!-- Datetime Picker Style CSS -->
+    <link rel="stylesheet" href="css/jquery.datetimepicker.css">
+    <!-- Magic popup CSS -->
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <!-- Switch Style CSS -->
+    <link rel="stylesheet" href="css/hover-min.css">
+    <!-- ReImageGrid CSS -->
+    <link rel="stylesheet" href="css/reImageGrid.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="conf/css/suplink-style.css">
+    <!-- Modernizr Js -->
+    <script src="js/modernizr-2.8.3.min.js"></script>
+</head>
+
+<style>
+    .scientific-sessions-section {
+        padding: 80px 0;
+        background-color: #f8fafc;
+        background-image: radial-gradient(#00bcd411 1px, transparent 1px);
+        background-size: 30px 30px;
+    }
+
+    .session-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .session-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 45px 35px;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        text-align: left;
+    }
+
+    .session-card:hover {
+        transform: translateY(-12px);
+        box-shadow: 0 25px 50px rgba(0, 188, 212, 0.12);
+        border-color: rgba(0, 188, 212, 0.3);
+    }
+
+    .session-card::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 5px;
+        background: linear-gradient(to right, #002147, #00bcd4);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .session-card:hover::after {
+        opacity: 1;
+    }
+
+    .session-card-icon {
+        width: 70px;
+        height: 70px;
+        background: linear-gradient(135deg, rgba(0, 33, 71, 0.05), rgba(0, 188, 212, 0.1));
+        border-radius: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 25px;
+        transition: all 0.4s ease;
+    }
+
+    .session-card:hover .session-card-icon {
+        background: linear-gradient(135deg, #002147, #00bcd4);
+        transform: scale(1.1);
+    }
+
+    .session-card-icon i {
+        font-size: 32px;
+        color: #00bcd4;
+        transition: all 0.4s ease;
+    }
+
+    .session-card:hover .session-card-icon i {
+        color: #fff;
+        transform: rotateY(360deg);
+    }
+
+    .session-number {
+        position: absolute;
+        top: 25px;
+        right: 25px;
+        font-size: 13px;
+        font-weight: 800;
+        color: #002147;
+        background: #f1f5f9;
+        padding: 6px 14px;
+        border-radius: 50px;
+        letter-spacing: 0.5px;
+        border: 1px solid rgba(0, 0, 0, 0.03);
+    }
+
+    .session-card h3 {
+        font-size: 22px;
+        line-height: 1.4;
+        font-weight: 700;
+        color: #1e293b;
+        margin-bottom: 20px;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    .session-card p {
+        font-size: 15px;
+        color: #64748b;
+        line-height: 1.7;
+        margin-bottom: 0;
+    }
+
+    .section-intro {
+        text-align: center;
+        margin-bottom: 70px;
+    }
+
+    .section-intro h2 {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 42px;
+        font-weight: 900;
+        color: #0d1e33;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+    }
+
+    .section-intro .highlight {
+        background: linear-gradient(to right, #002147, #00bcd4);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .section-intro p {
+        font-size: 18px;
+        color: #475569;
+        max-width: 750px;
+        margin: 0 auto;
+        line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+        .section-intro h2 {
+            font-size: 32px;
+        }
+
+        .session-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /* Floating WhatsApp Button Styles */
+    .float-whatsapp {
+        position: fixed;
+        width: 40px;
+        height: 40px;
+        bottom: 40px;
+        right: 40px;
+        background-color: #25d366;
+        color: #FFF;
+        border-radius: 50px;
+        text-align: center;
+        font-size: 20px;
+        box-shadow: 2px 2px 3px #999;
+        z-index: 10000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+
+    .float-whatsapp:hover {
+        background-color: #128c7e;
+        color: #fff;
+        transform: scale(1.1);
+    }
+
+    .my-float {
+        margin-top: 0;
+    }
+
+    /* Navigation Styles */
+    #desktop-nav ul li a.active,
+    #desktop-nav ul li a.active:hover,
+    #dropdown ul li a.active,
+    #dropdown ul li a.active:hover {
+        background-color: transparent !important;
+        color: #00bcd4 !important;
+        box-shadow: none !important;
+    }
+
+    #desktop-nav ul li a,
+    #dropdown ul li a {
+        transition: color .18s ease;
+    }
+
+    @media (max-width: 768px) {
+        .float-whatsapp {
+            width: 50px;
+            height: 50px;
+            bottom: 20px;
+            right: 20px;
+            font-size: 25px;
+        }
+    }
+</style>
+
+<body>
+    <!--[if lt IE 8]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+        <![endif]-->
+    <!-- Add your site or application content here -->
+    <!-- Preloader Start Here -->
+
+    <!-- Preloader End Here -->
+    <!-- Main Body Area Start Here -->
+    <div id="wrapper">
+        <style nonce="aR2ylDIiSqkzoJDrXwKTrwAAAMg">
+            .log {
+                background-color: #fff;
+            }
+
+            .logimg {
+                width: 119px;
+                margin-left: 24px;
+            }
+
+            .top-mail {
+                color: #fff;
+                font-size: 17px;
+                margin-top: 32px;
+                font-weight: 400;
+            }
+
+            .mail p {
+                margin-top: 7px;
+                margin-bottom: 7px;
+            }
+
+            .toper {
+                background: #0dbbed;
+                height: auto;
+            }
+        </style>
+
+
+        <!-- Header Area Start Here -->
+
+        <header style="position:relative; z-index:9999;">
+
+            <!-- CONFERENCE DATE TOP BAR -->
+            <div
+                style="background: linear-gradient(to right, #002147, #00bcd4); color: #fff; padding: 12px 0; text-align: center; font-family: 'Montserrat', sans-serif; font-weight: 700; border-bottom: 2px solid rgba(255,255,255,0.1); position: relative; z-index: 10000;">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-md-12">
+                            <span
+                                style="font-size: 1.1rem; letter-spacing: 1px; display: inline-flex; align-items: center; vertical-align: middle;">
+                                <i class="fa fa-calendar-check-o"
+                                    style="margin-right: 12px; color: #00e5ff; font-size: 1.3rem;"></i>
+                                <span style="text-transform: uppercase;">Conference Dates: September 10, 11 - 2026</span>
+                            </span>
+                            <span class="hidden-xs" style="margin: 0 25px; opacity: 0.3; font-weight: 300;">|</span>
+                            <span
+                                style="font-size: 1.1rem; letter-spacing: 1px; display: inline-flex; align-items: center; vertical-align: middle;">
+                                <i class="fa fa-map-marker"
+                                    style="margin-right: 12px; color: #00e5ff; font-size: 1.3rem;"></i>
+                                <span style="text-transform: uppercase;">Tamil Nadu, India</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DARK BLUE HEADER -->
+            <div class="bg-primary" style="
+            height:120px;
+            position:relative;
+            z-index:9999;
+         ">
+
+                <div class="container" style="height:120px;">
+                    <div class="row" style="
+                    margin:0;
+                    height:120px;
+                    display:flex;
+                    align-items:center;
+                 ">
+
+                        <!-- LOGO -->
+                        <div class="col-lg-2 col-md-3" style="
+                        height:120px !important;
+                        display:flex;
+                        align-items:center;
+                        justify-content:center;
+                        overflow:hidden;
+                     ">
+                            <a href="index.php.html" style="display:flex; align-items:center;">
+                                <img src="img/a&#32;lo.png" alt="logo" style="
+                                height:100px;
+                                width:auto;
+                                display:block;
+                             ">
+                            </a>
+                        </div>
+
+                        <!-- MENU -->
+                        <div class="col-lg-10 col-md-9" style="height:120px; display:flex; align-items:center;">
+
+                            <nav style="width:100%;">
+                                <ul style="
+                            display:flex;
+                            justify-content:center;
+                            align-items:center;
+                            height:120px;
+                            margin:0;
+                            padding:0;
+                            list-style:none;
+                        ">
+
+                                    <li style="margin:0 6px;">
+                                        <a href="index.php.html"
+                                            style="color:#e2eef0; font-size:16px; font-weight:500; text-decoration:none;">
+                                            Home
+                                        </a>
+                                    </li>
+
+                                    <li style="margin:0 6px;">
+                                        <a href="about.php.html"
+                                            style="color:#fff; font-size:16px; font-weight:500; text-decoration:none;">
+                                            About
+                                        </a>
+                                    </li>
+                                    <li style="margin:0 6px;">
+                                        <a href="committee.php.html"
+                                            style="color:#fff; font-size:16px; font-weight:500; text-decoration:none;">
+                                            Committee
+                                        </a>
+                                    </li>
+
+                                    <li style="margin:0 12px;" class="has-child-menu">
+                                        <a href="science.html#"
+                                            style="color:#fff; font-size:16px; font-weight:500; text-decoration:none;">
+                                            Paper Submission
+                                        </a>
+                                        <ul class="thired-level">
+                                            <li><a href="about.php.html#cfp">Call for Papers</a></li>
+                                            <li><a href="date.html">Important Dates</a></li>
+                                            <li><a href="submit.html">Abstract Submission</a></li>
+                                            <li><a href="guide.html">Author Guidelines</a></li>
+                                            <li><a href="register.html">Full paper submission</a></li>
+                                        </ul>
+                                    </li>
+
+                                    <li style="margin:0 6px;">
+                                        <a href="register.html"
+                                            style="color:#fff; font-size:16px; font-weight:500; text-decoration:none;">
+                                            Register
+                                        </a>
+                                    </li>
+
+                                    <li style="margin:0 6px;">
+                                        <a href="science.html"
+                                            style="color:#40abe9; font-size:16px; font-weight:500; text-decoration:none;">
+                                            Scientific Sessions
+                                        </a>
+                                    </li>
+
+
+
+                                    <li style="margin:0 6px;">
+                                        <a href="past-speaker.php.html"
+                                            style="color:#fff; font-size:16px; font-weight:500; text-decoration:none;">
+                                            Speakers
+                                        </a>
+                                    </li>
+
+                                    <li style="margin:0 6px;">
+                                        <a href="journals.php.html"
+                                            style="color:#fff; font-size:16px; font-weight:500; text-decoration:none;">
+                                            Journals
+                                        </a>
+                                    </li>
+                                    <li style="margin:0 6px;">
+                                        <a href="venue.php.html"
+                                            style="color:#fff; font-size:16px; font-weight:500; text-decoration:none;">
+                                            Venue
+                                        </a>
+                                    </li>
+
+                                    <li style="margin:0 6px;">
+                                        <a href="contact.php.html"
+                                            style="color:#fff; font-size:16px; font-weight:500; text-decoration:none;">
+                                            Contact Us
+                                        </a>
+                                    </li>
+
+                                </ul>
+                            </nav>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </header>
+
+        <!-- Hero Banner -->
+        <section class="suplink-hero">
+            <div class="container" style="text-align: center;">
+                <div class="suplink-hero-title">International Conference on Innovation, Visionary Engineering, and
+                    Next-generation Technology (INVENT-2026)</div>
+                <div class="suplink-hero-date">September 10-11, 2026 | Tamil Nadu, India</div>
+                <h1>Scientific Sessions</h1>
+            </div>
+        </section>
+        <!-- Scientific Sessions Section Start -->
+        <section class="scientific-sessions-section">
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Scientific <span class="highlight">Sessions</span></h2>
+                    <p>Explore our carefully curated technical tracks featuring cutting-edge research and innovation in
+                        engineering and technology.</p>
+                </div>
+
+                <div class="session-grid">
+                    <!-- Session 1 -->
+                    <div class="session-card">
+                        <div class="session-number">Session 01</div>
+                        <div class="session-card-icon">
+                            <i class="fa fa-signal"></i>
+                        </div>
+                        <h3>AI-Enabled 6G Communication Systems and Intelligent Signal Processing</h3>
+                        <p>Focusing on the evolution of wireless networks, featuring 6G architectures, intelligent
+                            signal processing, and ultra-high bandwidth connectivity solutions.</p>
+                    </div>
+
+                    <!-- Session 2 -->
+                    <div class="session-card">
+                        <div class="session-number">Session 02</div>
+                        <div class="session-card-icon">
+                            <i class="fa fa-bolt"></i>
+                        </div>
+                        <h3>AI-Driven Smart Grids and Renewable Energy Integration</h3>
+                        <p>Driving sustainability through intelligent power systems, focusing on smart grid
+                            optimization, renewable harvesting, and efficient energy management.</p>
+                    </div>
+
+                    <!-- Session 3 -->
+                    <div class="session-card">
+                        <div class="session-number">Session 03</div>
+                        <div class="session-card-icon">
+                            <i class="fa fa-cloud"></i>
+                        </div>
+                        <h3>Edgeï¿½Cloud Computing Architectures for Real-Time Intelligent Applications</h3>
+                        <p>Analyzing the synergy between edge and cloud computing to power low-latency distributed
+                            intelligence and real-time autonomous systems.</p>
+                    </div>
+
+                    <!-- Session 4 -->
+                    <div class="session-card">
+                        <div class="session-number">Session 04</div>
+                        <div class="session-card-icon">
+                            <i class="fa fa-ship"></i>
+                        </div>
+                        <h3>Autonomous Marine Vehicles and Intelligent Ocean Monitoring Systems</h3>
+                        <p>Advancing marine technology with AI-driven autonomous vessels and persistent ocean monitoring
+                            platforms for environmental resilience.</p>
+                    </div>
+
+                    <!-- Session 5 -->
+                    <div class="session-card">
+                        <div class="session-number">Session 05</div>
+                        <div class="session-card-icon">
+                            <i class="fa fa-rocket"></i>
+                        </div>
+                        <h3>Autonomous Aerospace Systems for Space Exploration and Earth Observation</h3>
+                        <p>Pioneering the next frontier with intelligent aerospace systems designed for deep space
+                            exploration and high-precision planet observation.</p>
+                    </div>
+
+                    <!-- Session 6 -->
+                    <div class="session-card">
+                        <div class="session-number">Session 06</div>
+                        <div class="session-card-icon">
+                            <i class="fa fa-building"></i>
+                        </div>
+                        <h3>Digital Twin and IoT-Based Smart Infrastructure for Resilient Cities</h3>
+                        <p>Harnessing digital twins and IoT to build resilient, efficient urban environments and smart
+                            infrastructure for the future.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Scientific Sessions Section End -->
+
+
+
+
+
+        <script>
+            document.addEventListener('wpcf7mailsent', function (event) {
+                if ('4444' == event.detail.contactFormId) {
+                    window.open(
+                        'https://cognitionconferences.com/robotics/wp-content/uploads/2023/09/Robotics-Brochure-1.pdf',
+                        '_blank' // <- This is what makes it open in a new window.
+                    );
+                }
+            }, false);
+        </script>
+
+        <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/robotics/*"},{"not":{"href_matches":["/robotics/wp-*.php","/robotics/wp-admin/*","/robotics/wp-content/uploads/*","/robotics/wp-content/*","/robotics/wp-content/plugins/*","/robotics/wp-content/themes/cognition/*","/robotics/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+        <script>
+            const lazyloadRunObserver = () => {
+                const lazyloadBackgrounds = document.querySelectorAll(`.e-con.e-parent:not(.e-lazyloaded)`);
+                const lazyloadBackgroundObserver = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            let lazyloadBackground = entry.target;
+                            if (lazyloadBackground) {
+                                lazyloadBackground.classList.add('e-lazyloaded');
+                            }
+                            lazyloadBackgroundObserver.unobserve(entry.target);
+                        }
+                    });
+                }, { rootMargin: '200px 0px 200px 0px' });
+                lazyloadBackgrounds.forEach((lazyloadBackground) => {
+                    lazyloadBackgroundObserver.observe(lazyloadBackground);
+                });
+            };
+            const events = [
+                'DOMContentLoaded',
+                'elementor/lazyload/observe',
+            ];
+            events.forEach((event) => {
+                document.addEventListener(event, lazyloadRunObserver);
+            });
+        </script>
+        <script type="text/javascript" src="https://inventconference.in/wp-includes/js/dist/hooks.min.js@ver=dd5603f07f9220ed27f1"
+            id="wp-hooks-js"></script>
+        <script type="text/javascript" src="https://inventconference.in/wp-includes/js/dist/i18n.min.js@ver=c26c3dc7bed366793375"
+            id="wp-i18n-js"></script>
+        <script type="text/javascript" id="wp-i18n-js-after">
+            /* <![CDATA[ */
+            wp.i18n.setLocaleData({ 'text direction\u0004ltr': ['ltr'] });
+            //# sourceURL=wp-i18n-js-after
+            /* ]]> */
+        </script>
+        <script type="text/javascript" src="https://inventconference.in/wp-content/plugins/contact-form-7/includes/swv/js/index.js@ver=6.1.2"
+            id="swv-js"></script>
+        <script type="text/javascript" id="contact-form-7-js-before">
+            /* <![CDATA[ */
+            var wpcf7 = {
+                "api": {
+                    "root": "https:\/\/cognitionconferences.com\/robotics\/wp-json\/",
+                    "namespace": "contact-form-7\/v1"
+                }
+            };
+            //# sourceURL=contact-form-7-js-before
+            /* ]]> */
+        </script>
+        <script type="text/javascript" src="https://inventconference.in/wp-content/plugins/contact-form-7/includes/js/index.js@ver=6.1.2"
+            id="contact-form-7-js"></script>
+        <script type="text/javascript"
+            src="https://inventconference.in/wp-content/plugins/country-phone-field-contact-form-7/assets/js/intlTelInput.min.js@ver=6.9"
+            id="nbcpf-intlTelInput-script-js"></script>
+        <script type="text/javascript" id="nbcpf-countryFlag-script-js-extra">
+            /* <![CDATA[ */
+            var nbcpf = { "ajaxurl": "https://cognitionconferences.com/robotics/wp-admin/admin-ajax.php" };
+            //# sourceURL=nbcpf-countryFlag-script-js-extra
+            /* ]]> */
+        </script>
+        <script type="text/javascript"
+            src="https://inventconference.in/wp-content/plugins/country-phone-field-contact-form-7/assets/js/countrySelect.min.js@ver=6.9"
+            id="nbcpf-countryFlag-script-js"></script>
+        <script type="text/javascript" id="nbcpf-countryFlag-script-js-after">
+            /* <![CDATA[ */
+            (function ($) {
+                $(function () {
+                    $(".wpcf7-countrytext").countrySelect({
+
+                    });
+                    $(".wpcf7-phonetext").intlTelInput({
+                        autoHideDialCode: true,
+                        autoPlaceholder: true,
+                        nationalMode: false,
+                        separateDialCode: true,
+                        hiddenInput: "full_number",
+
+                    });
+
+                    $(".wpcf7-phonetext").each(function () {
+                        var hiddenInput = $(this).attr('name');
+                        //console.log(hiddenInput);
+                        var dial_code = $(this).siblings(".flag-container").find(".selected-flag .selected-dial-code").text();
+                        $("input[name=" + hiddenInput + "-country-code]").val(dial_code);
+                    });
+
+                    $(".wpcf7-phonetext").on("countrychange", function () {
+                        // do something with iti.getSelectedCountryData()
+                        //console.log(this.value);
+                        var hiddenInput = $(this).attr("name");
+                        var dial_code = $(this).siblings(".flag-container").find(".selected-flag .selected-dial-code").text();
+                        $("input[name=" + hiddenInput + "-country-code]").val(dial_code);
+
+                    });
+
+                    var isMobile = /Android.+Mobile|webOS|iPhone|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+                    $(".wpcf7-phonetext").on("keyup", function () {
+                        var dial_code = $(this).siblings(".flag-container").find(".selected-flag .selected-dial-code").text();
+
+                        var value = $(this).val();
+                        if (value == "+")
+                            $(this).val("");
+                        else if (value.indexOf("+") == "-1")
+                            $(this).val(dial_code + value);
+                        else if (value.indexOf("+") > 0)
+                            $(this).val(dial_code + value.substring(dial_code.length));
+                    }); $(".wpcf7-countrytext").on("keyup", function () {
+                        var country_name = $(this).siblings(".flag-dropdown").find(".country-list li.active span.country-name").text();
+                        if (country_name == "")
+                            var country_name = $(this).siblings(".flag-dropdown").find(".country-list li.highlight span.country-name").text();
+
+                        var value = $(this).val();
+                        //console.log(country_name, value);
+                        $(this).val(country_name + value.substring(country_name.length));
+                    });
+
+                });
+            })(jQuery);
+            //# sourceURL=nbcpf-countryFlag-script-js-after
+            /* ]]> */
+        </script>
+        <script type="text/javascript" id="custom-ajax-js-extra">
+            /* <![CDATA[ */
+            var custom_ajax = { "ajax_url": "https://cognitionconferences.com/robotics/wp-admin/admin-ajax.php" };
+            //# sourceURL=custom-ajax-js-extra
+            /* ]]> */
+        </script>
+        <script type="text/javascript" src="https://inventconference.in/wp-content/themes/cognition/js/custom-post-ajax.js@ver=1.0"
+            id="custom-ajax-js"></script>
+        <script type="text/javascript"
+            src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js?ver=1.6.9"
+            id="cognition-angular-js"></script>
+        <script type="text/javascript"
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js?ver=5.2.1"
+            id="cognition-bootstrap-js"></script>
+        <script type="text/javascript"
+            src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js?ver=1.8.1"
+            id="cognition-slick-js"></script>
+        <script type="text/javascript" src="https://inventconference.in/wp-content/themes/cognition/assets/js/main.js@ver=1.0"
+            id="cognition-main-js"></script>
+        <script type="text/javascript"
+            src="https://www.google.com/recaptcha/api.js?render=6Ld_HiQpAAAAAOLtgILCKcu7Kj9ffa6adzCGp0nv&amp;ver=3.0"
+            id="google-recaptcha-js"></script>
+        <script type="text/javascript" src="https://inventconference.in/wp-includes/js/dist/vendor/wp-polyfill.min.js@ver=3.15.0"
+            id="wp-polyfill-js"></script>
+        <script type="text/javascript" id="wpcf7-recaptcha-js-before">
+            /* <![CDATA[ */
+            var wpcf7_recaptcha = {
+                "sitekey": "6Ld_HiQpAAAAAOLtgILCKcu7Kj9ffa6adzCGp0nv",
+                "actions": {
+                    "homepage": "homepage",
+                    "contactform": "contactform"
+                }
+            };
+            //# sourceURL=wpcf7-recaptcha-js-before
+            /* ]]> */
+        </script>
+        <script type="text/javascript" src="https://inventconference.in/wp-content/plugins/contact-form-7/modules/recaptcha/index.js@ver=6.1.2"
+            id="wpcf7-recaptcha-js"></script>
+        <script type="text/javascript" src="https://inventconference.in/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js@ver=3.32.4"
+            id="elementor-webpack-runtime-js"></script>
+        <script type="text/javascript"
+            src="https://inventconference.in/wp-content/plugins/elementor/assets/js/frontend-modules.min.js@ver=3.32.4"
+            id="elementor-frontend-modules-js"></script>
+        <script type="text/javascript" src="https://inventconference.in/wp-includes/js/jquery/ui/core.min.js@ver=1.13.3"
+            id="jquery-ui-core-js"></script>
+        <script type="text/javascript" id="elementor-frontend-js-before">
+            /* <![CDATA[ */
+            var elementorFrontendConfig = { "environmentMode": { "edit": false, "wpPreview": false, "isScriptDebug": false }, "i18n": { "shareOnFacebook": "Share on Facebook", "shareOnTwitter": "Share on Twitter", "pinIt": "Pin it", "download": "Download", "downloadImage": "Download image", "fullscreen": "Fullscreen", "zoom": "Zoom", "share": "Share", "playVideo": "Play Video", "previous": "Previous", "next": "Next", "close": "Close", "a11yCarouselPrevSlideMessage": "Previous slide", "a11yCarouselNextSlideMessage": "Next slide", "a11yCarouselFirstSlideMessage": "This is the first slide", "a11yCarouselLastSlideMessage": "This is the last slide", "a11yCarouselPaginationBulletMessage": "Go to slide" }, "is_rtl": false, "breakpoints": { "xs": 0, "sm": 480, "md": 768, "lg": 1025, "xl": 1440, "xxl": 1600 }, "responsive": { "breakpoints": { "mobile": { "label": "Mobile Portrait", "value": 767, "default_value": 767, "direction": "max", "is_enabled": true }, "mobile_extra": { "label": "Mobile Landscape", "value": 880, "default_value": 880, "direction": "max", "is_enabled": false }, "tablet": { "label": "Tablet Portrait", "value": 1024, "default_value": 1024, "direction": "max", "is_enabled": true }, "tablet_extra": { "label": "Tablet Landscape", "value": 1200, "default_value": 1200, "direction": "max", "is_enabled": false }, "laptop": { "label": "Laptop", "value": 1366, "default_value": 1366, "direction": "max", "is_enabled": false }, "widescreen": { "label": "Widescreen", "value": 2400, "default_value": 2400, "direction": "min", "is_enabled": false } }, "hasCustomBreakpoints": false }, "version": "3.32.4", "is_static": false, "experimentalFeatures": { "additional_custom_breakpoints": true, "home_screen": true, "global_classes_should_enforce_capabilities": true, "e_variables": true, "cloud-library": true, "e_opt_in_v4_page": true, "import-export-customization": true }, "urls": { "assets": "https:\/\/cognitionconferences.com\/robotics\/wp-content\/plugins\/elementor\/assets\/", "ajaxurl": "https:\/\/cognitionconferences.com\/robotics\/wp-admin\/admin-ajax.php", "uploadUrl": "https:\/\/cognitionconferences.com\/robotics\/wp-content\/uploads" }, "nonces": { "floatingButtonsClickTracking": "5f122c832c" }, "swiperClass": "swiper", "settings": { "page": [], "editorPreferences": [] }, "kit": { "active_breakpoints": ["viewport_mobile", "viewport_tablet"], "global_image_lightbox": "yes", "lightbox_enable_counter": "yes", "lightbox_enable_fullscreen": "yes", "lightbox_enable_zoom": "yes", "lightbox_enable_share": "yes", "lightbox_title_src": "title", "lightbox_description_src": "description" }, "post": { "id": 139, "title": "Robotics%20Conference%20%7C%20Automation%20Meetings%20%7C%20Cognition%20Conferences", "excerpt": "Experience a multitude of captivating scientific sessions at the International Conference on Environmental Science and Green Energy in Paris, France, from May 13-15, 2024. Immerse yourself in the forefront of research and innovations that are revolutionizing the field of environmental science and sustainable energy. Engage with prominent experts, take part in stimulating discussions, and acquire profound insights into the cutting-edge advancements in green technologies. Together, let's foster knowledge and collaboration to shape a greener and more sustainable future for our planet.", "featuredImage": false } };
+            //# sourceURL=elementor-frontend-js-before
+            /* ]]> */
+        </script>
+        <script type="text/javascript" src="https://inventconference.in/wp-content/plugins/elementor/assets/js/frontend.min.js@ver=3.32.4"
+            id="elementor-frontend-js"></script>
+        <script type="text/javascript" src="https://inventconference.in/wp-includes/js/hoverIntent.min.js@ver=1.10.2"
+            id="hoverIntent-js"></script>
+        <script type="text/javascript" src="https://inventconference.in/wp-content/plugins/megamenu/js/maxmegamenu.js@ver=3.6.2"
+            id="megamenu-js"></script>
+        <script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://cognitionconferences.com/robotics/wp-includes/js/wp-emoji-release.min.js?ver=6.9"}}
+</script>
+        <script type="module">
+            /* <![CDATA[ */
+            /*! This file is auto-generated */
+            const a = JSON.parse(document.getElementById("wp-emoji-settings").textContent), o = (window._wpemojiSettings = a, "wpEmojiSettingsSupports"), s = ["flag", "emoji"]; function i(e) { try { var t = { supportTests: e, timestamp: (new Date).valueOf() }; sessionStorage.setItem(o, JSON.stringify(t)) } catch (e) { } } function c(e, t, n) { e.clearRect(0, 0, e.canvas.width, e.canvas.height), e.fillText(t, 0, 0); t = new Uint32Array(e.getImageData(0, 0, e.canvas.width, e.canvas.height).data); e.clearRect(0, 0, e.canvas.width, e.canvas.height), e.fillText(n, 0, 0); const a = new Uint32Array(e.getImageData(0, 0, e.canvas.width, e.canvas.height).data); return t.every((e, t) => e === a[t]) } function p(e, t) { e.clearRect(0, 0, e.canvas.width, e.canvas.height), e.fillText(t, 0, 0); var n = e.getImageData(16, 16, 1, 1); for (let e = 0; e < n.data.length; e++)if (0 !== n.data[e]) return !1; return !0 } function u(e, t, n, a) { switch (t) { case "flag": return n(e, "\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f", "\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f") ? !1 : !n(e, "\ud83c\udde8\ud83c\uddf6", "\ud83c\udde8\u200b\ud83c\uddf6") && !n(e, "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f", "\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f"); case "emoji": return !a(e, "\ud83e\u1fac8") }return !1 } function f(e, t, n, a) { let r; const o = (r = "undefined" != typeof WorkerGlobalScope && self instanceof WorkerGlobalScope ? new OffscreenCanvas(300, 150) : document.createElement("canvas")).getContext("2d", { willReadFrequently: !0 }), s = (o.textBaseline = "top", o.font = "600 32px Arial", {}); return e.forEach(e => { s[e] = t(o, e, n, a) }), s } function r(e) { var t = document.createElement("script"); t.src = e, t.defer = !0, document.head.appendChild(t) } a.supports = { everything: !0, everythingExceptFlag: !0 }, new Promise(t => { let n = function () { try { var e = JSON.parse(sessionStorage.getItem(o)); if ("object" == typeof e && "number" == typeof e.timestamp && (new Date).valueOf() < e.timestamp + 604800 && "object" == typeof e.supportTests) return e.supportTests } catch (e) { } return null }(); if (!n) { if ("undefined" != typeof Worker && "undefined" != typeof OffscreenCanvas && "undefined" != typeof URL && URL.createObjectURL && "undefined" != typeof Blob) try { var e = "postMessage(" + f.toString() + "(" + [JSON.stringify(s), u.toString(), c.toString(), p.toString()].join(",") + "));", a = new Blob([e], { type: "text/javascript" }); const r = new Worker(URL.createObjectURL(a), { name: "wpTestEmojiSupports" }); return void (r.onmessage = e => { i(n = e.data), r.terminate(), t(n) }) } catch (e) { } i(n = f(s, u, c, p)) } t(n) }).then(e => { for (const n in e) a.supports[n] = e[n], a.supports.everything = a.supports.everything && a.supports[n], "flag" !== n && (a.supports.everythingExceptFlag = a.supports.everythingExceptFlag && a.supports[n]); var t; a.supports.everythingExceptFlag = a.supports.everythingExceptFlag && !a.supports.flag, a.supports.everything || ((t = a.source || {}).concatemoji ? r(t.concatemoji) : t.wpemoji && t.twemoji && (r(t.twemoji), r(t.wpemoji))) });
+            //# sourceURL=https://cognitionconferences.com/robotics/wp-includes/js/wp-emoji-loader.min.js
+            /* ]]> */
+        </script>
+
+
+
+
+
+
+
+
+
+        <a href="https://wa.me/919344296887" class="float-whatsapp" target="_blank">
+            <i class="fa fa-whatsapp my-float"></i>
+        </a>
+
+        <footer class="suplink-footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6">
+                        <a href="index.php.html" style="display:inline-block; margin-bottom: 25px;">
+                            <img src="img/a&#32;lo.png" alt="Logo" style="width:200px; height:auto;">
+                        </a>
+                        <div class="footer-social-links">
+                            <a href="https://www.linkedin.com/in/invent-conference-7a45343a4"><i
+                                    class="fa fa-linkedin"></i></a>
+                            <a href="https://x.com/Invent247303"><i class="fa fa-twitter"></i></a>
+                            <a href="https://www.instagram.com/invent_2026/"><i class="fa fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.php.html">Home</a></li>
+                            <li><a href="about.php.html">About Us</a></li>
+                            <li><a href="committee.php.html">Committee</a></li>
+                            <li><a href="register.html">Registration</a></li>
+                            <li><a href="contact.php.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <h3>Contact Info</h3>
+                        <div class="footer-contact-item">
+                            <i class="fa fa-phone"></i>
+                            <div>
+                                <p style="margin:0;"><a href="tel:+919344296887"
+                                        style="color:inherit; text-decoration:none;">+91 9344296887</a></p>
+                                <p style="margin:0;"><a href="tel:+919123539224"
+                                        style="color:inherit; text-decoration:none;">+91 9123539224</a></p>
+                            </div>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fa fa-envelope"></i>
+                            <div>
+                                <p style="margin:0;"><a href="mailto:info@inventconference.in"
+                                        style="color:inherit; text-decoration:none;">info@inventconference.in</a></p>
+                                <p style="margin:0;"><a href="mailto:admin@inventconference.in"
+                                        style="color:inherit; text-decoration:none;">admin@inventconference.in</a></p>
+                                <p style="margin:0;"><a href="mailto:contact@inventconference.in"
+                                        style="color:inherit; text-decoration:none;">contact@inventconference.in</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="suplink-footer-bottom">
+                    <p>&copy; <span id="year"></span> INVENT Conference. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+        <script nonce="aR2ylDIiSqkzoJDrXwKTrwAAAMg">
+            document.getElementById("year").textContent = new Date().getFullYear();
+        </script> <!-- Footer Area End Here -->
+    </div>
+    <!-- Main Body Area End Here -->
+    <!-- jquery-->
+    <script src="js/jquery-2.2.4.min.js" type="text/javascript"></script>
+    <!-- Plugins js -->
+    <script src="js/plugins.js" type="text/javascript"></script>
+    <!-- Bootstrap js -->
+    <script src="js/bootstrap.min.js" type="text/javascript"></script>
+    <!-- WOW JS -->
+    <script src="js/wow.min.js"></script>
+    <!-- Nivo slider js -->
+    <script src="vendor/slider/js/jquery.nivo.slider.js" type="text/javascript"></script>
+    <script src="vendor/slider/home.js" type="text/javascript"></script>
+    <!-- Owl Cauosel JS -->
+    <script src="vendor/OwlCarousel/owl.carousel.min.js" type="text/javascript"></script>
+    <!-- Meanmenu Js -->
+    <script src="js/jquery.meanmenu.min.js" type="text/javascript"></script>
+    <!-- Srollup js -->
+    <script src="js/jquery.scrollUp.min.js" type="text/javascript"></script>
+    <!-- jquery.counterup js -->
+    <script src="js/jquery.counterup.min.js"></script>
+    <script src="js/waypoints.min.js"></script>
+    <!-- Countdown js -->
+    <script src="js/jquery.countdown.min.js" type="text/javascript"></script>
+    <!-- Isotope js -->
+    <script src="js/isotope.pkgd.min.js" type="text/javascript"></script>
+    <!-- Magic Popup js -->
+    <script src="js/jquery.magnific-popup.min.js" type="text/javascript"></script>
+    <!-- Gridrotator js -->
+    <script src="js/jquery.gridrotator.js" type="text/javascript"></script>
+    <!-- Custom Js -->
+    <script src="js/main.js" type="text/javascript"></script>
+
+    <!-- Custom Live Chat Widget -->
+    <style>
+        .live-chat-widget {
+            display: none;
+            position: fixed;
+            bottom: 100px;
+            left: 30px;
+            width: 380px;
+            max-width: 90vw;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 40px rgba(0, 0, 0, 0.16);
+            z-index: 999998;
+            font-family: 'Montserrat', sans-serif;
+            overflow: hidden;
+        }
+
+        .live-chat-widget.active {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .chat-header {
+            background: linear-gradient(135deg, #002147 0%, #00bcd4 100%);
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chat-header h3 {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .chat-close-btn {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            padding: 0;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .chat-close-btn:hover {
+            opacity: 0.8;
+        }
+
+        .chat-body {
+            padding: 20px;
+            max-height: 400px;
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        .form-group-chat {
+            margin-bottom: 15px;
+        }
+
+        .form-group-chat label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #002147;
+            font-size: 13px;
+        }
+
+        .form-group-chat input,
+        .form-group-chat textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 13px;
+            box-sizing: border-box;
+        }
+
+        .form-group-chat input:focus,
+        .form-group-chat textarea:focus {
+            outline: none;
+            border-color: #00bcd4;
+            box-shadow: 0 0 5px rgba(0, 188, 212, 0.3);
+        }
+
+        .form-group-chat textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .chat-footer {
+            padding: 15px 20px;
+            background: #f9f9f9;
+            border-top: 1px solid #eee;
+        }
+
+        .chat-submit-btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #002147 0%, #00bcd4 100%);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .chat-submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 3px 10px rgba(0, 188, 212, 0.3);
+        }
+
+        .chat-submit-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .required {
+            color: #e74c3c;
+        }
+
+        .chat-success-message {
+            text-align: center;
+            padding: 30px 20px;
+            color: #27ae60;
+        }
+
+        .chat-success-message i {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .chat-success-message p {
+            margin: 10px 0;
+            font-size: 14px;
+        }
+
+        @media (max-width: 480px) {
+            .live-chat-widget {
+                width: calc(100vw - 20px);
+                bottom: 80px;
+                left: 10px;
+            }
+        }
+    </style>
+
+    <div id="liveChat" class="live-chat-widget">
+        <div class="chat-header">
+            <h3>💬 Live Chat</h3>
+            <button class="chat-close-btn" onclick="closeLiveChat()">✕</button>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <form id="liveChatForm">
+                <div class="form-group-chat">
+                    <label>Full Name <span class="required">*</span></label>
+                    <input type="text" id="chatName" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group-chat">
+                    <label>Phone Number <span class="required">*</span></label>
+                    <input type="tel" id="chatPhone" placeholder="Enter your phone number" required>
+                </div>
+                <div class="form-group-chat">
+                    <label>Email Address</label>
+                    <input type="email" id="chatEmail" placeholder="Enter your email (optional)">
+                </div>
+                <div class="form-group-chat">
+                    <label>Your Question <span class="required">*</span></label>
+                    <textarea id="chatQuestion" placeholder="Please describe your question..." required></textarea>
+                </div>
+            </form>
+        </div>
+        <div class="chat-footer">
+            <button class="chat-submit-btn" onclick="submitLiveChat()" id="chatSubmitBtn">Send Message</button>
+        </div>
+    </div>
+
+    <div id="custom-chat-trigger" onclick="openLiveChat();">
+        <i class="fa fa-comments"></i> <span>Live Chat</span>
+    </div>
+
+    <script>
+        function openLiveChat() { document.getElementById('liveChat').classList.add('active'); }
+        function closeLiveChat() { document.getElementById('liveChat').classList.remove('active'); }
+        function submitLiveChat() {
+            const name = document.getElementById('chatName').value.trim();
+            const phone = document.getElementById('chatPhone').value.trim();
+            const email = document.getElementById('chatEmail').value.trim();
+            const question = document.getElementById('chatQuestion').value.trim();
+            if (!name || !phone || !question) {
+                alert('Please fill all required fields');
+                return;
+            }
+
+            const chatMessage = {
+                name: name,
+                phone: phone,
+                email: email || 'Not provided',
+                question: question,
+                timestamp: new Date().toISOString()
+            };
+            let messages = JSON.parse(localStorage.getItem('liveChatMessages')) || [];
+            messages.unshift(chatMessage);
+            localStorage.setItem('liveChatMessages', JSON.stringify(messages));
+
+            const submitBtn = document.getElementById('chatSubmitBtn');
+            submitBtn.innerHTML = 'Sending...';
+            submitBtn.disabled = true;
+
+            const adminFormData = new FormData();
+            adminFormData.append('_subject', `⚡ NEW LIVE CHAT - ${name} - INVENT 2026`);
+            adminFormData.append('_template', 'table');
+            adminFormData.append('_captcha', 'false');
+            adminFormData.append('Customer Name', name);
+            adminFormData.append('Customer Phone', phone);
+            adminFormData.append('Customer Email', email || 'Not provided');
+            adminFormData.append('Question/Issue', question);
+            adminFormData.append('Time', new Date().toLocaleString());
+            adminFormData.append('Message', `New live chat message received from ${name}. View in admin dashboard to respond.`);
+
+            const customerFormData = new FormData();
+            customerFormData.append('_subject', 'We Received Your Message - INVENT 2026');
+            customerFormData.append('_template', 'table');
+            customerFormData.append('_captcha', 'false');
+            customerFormData.append('Customer Name', name);
+            customerFormData.append('Message', 'Thank you for contacting INVENT 2026! We have received your message and will respond as soon as possible. Our team will get back to you within 24 hours.');
+
+            Promise.all([
+                fetch('https://formsubmit.co/contact@inventconference.in', {
+                    method: 'POST',
+                    body: adminFormData
+                }),
+                fetch('https://formsubmit.co/' + (email || 'contact@inventconference.in'), {
+                    method: 'POST',
+                    body: customerFormData
+                })
+            ])
+                .then(responses => {
+                    if (responses.every(r => r.ok)) {
+                        document.getElementById('chatBody').innerHTML = '<div class="chat-success-message"><i class="fa fa-check-circle"></i><p><strong>Thank you!</strong></p><p>Your message has been sent successfully.</p><p>We\'ll get back to you soon!</p></div>';
+                        document.getElementById('chatSubmitBtn').style.display = 'none';
+                        setTimeout(() => { closeLiveChat(); resetLiveChat(); }, 3000);
+                    } else {
+                        throw new Error('Failed');
+                    }
+                })
+                .catch(error => {
+                    alert('Error sending message. Please try again.');
+                    submitBtn.innerHTML = 'Send Message';
+                    submitBtn.disabled = false;
+                });
+        }
+        function resetLiveChat() {
+            document.getElementById('chatName').value = '';
+            document.getElementById('chatPhone').value = '';
+            document.getElementById('chatEmail').value = '';
+            document.getElementById('chatQuestion').value = '';
+            document.getElementById('chatSubmitBtn').style.display = 'block';
+            document.getElementById('chatSubmitBtn').innerHTML = 'Send Message';
+            location.reload();
+        }
+    </script>
+</body>
+
+
+<!-- Mirrored from www.radiustheme.com/demo/html/academics/academics/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 24 Jan 2025 07:00:14 GMT -->
+
+</html>
+
